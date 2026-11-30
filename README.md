@@ -17,7 +17,7 @@ The public record is older than the 2023 Llama moment, and this list does not in
 
 Deduplicated by normalized URL (trailing slash, `www.`, query, and fragment stripped).
 
-**284 unique links** · Ingested **2026-09-22 PT** · License for this compilation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (linked projects keep their own licenses).
+**285 unique links** · Ingested **2026-09-22 PT** · License for this compilation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (linked projects keep their own licenses).
 
 ### Start here
 
@@ -41,10 +41,10 @@ Deduplicated by normalized URL (trailing slash, `www.`, query, and fragment stri
   - [Fully open model flows](#fully-open-model-flows) (7)
   - [Permissive open weights](#permissive-open-weights) (16)
   - [Open weights, restricted licenses](#open-weights-restricted-licenses) (18)
-- [Use cases](#use-cases) (42)
+- [Use cases](#use-cases) (43)
   - [Agents](#agents) (11)
   - [Coding](#coding) (7)
-  - [RAG and knowledge](#rag-and-knowledge) (11)
+  - [RAG and knowledge](#rag-and-knowledge) (12)
   - [Creative and local chat](#creative-and-local-chat) (3)
   - [On-device apps](#on-device-apps) (3)
   - [Research tools](#research-tools) (7)
@@ -238,6 +238,7 @@ Applications and libraries that run on open weights. Hosted-only products stay o
 - [Haystack](https://github.com/deepset-ai/haystack) — Open pipeline library for retrieval and question answering. Local generators are a normal backend.
 - [Khoj](https://github.com/khoj-ai/khoj) — Self-hosted personal research assistant over your notes and documents, with local model support.
 - [LlamaIndex](https://github.com/run-llama/llama_index) — Data framework for retrieval on top of an LLM. The name is historical; it is not tied to Meta's license.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — MIT-licensed desktop app that retrieves and cites passages from local PDFs and office documents, with support for a compatible local model endpoint.
 - [PrivateGPT](https://github.com/zylon-ai/private-gpt) — The early local-document QA app. Still a clear example of RAG that never sends the prompt to a hosted model.
 - [RAGFlow](https://github.com/infiniflow/ragflow) — Open RAG engine with document parsing and a UI. Aimed at self-hosting, including open models.
 - [Sentence Transformers](https://github.com/huggingface/sentence-transformers) — The usual open library for embedding models that sit in front of an open generator.

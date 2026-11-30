@@ -3026,5 +3026,15 @@
     "sources": [
       "seed-manual"
     ]
+  },
+  {
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "title": "Orkas",
+    "category": "Use cases",
+    "subsection": "RAG and knowledge",
+    "blurb": "MIT-licensed desktop app that retrieves and cites passages from local PDFs and office documents, with support for a compatible local model endpoint.",
+    "sources": [
+      "vendor-pages"
+    ]
   }
 ]
