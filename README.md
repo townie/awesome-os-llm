@@ -17,7 +17,7 @@ The public record is older than the 2023 Llama moment, and this list does not in
 
 Deduplicated by normalized URL (trailing slash, `www.`, query, and fragment stripped).
 
-**284 unique links** · Ingested **2026-09-22 PT** · License for this compilation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (linked projects keep their own licenses).
+**285 unique links** · Ingested **2026-09-22 PT** · License for this compilation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (linked projects keep their own licenses).
 
 ### Start here
 
@@ -48,9 +48,9 @@ Deduplicated by normalized URL (trailing slash, `www.`, query, and fragment stri
   - [Creative and local chat](#creative-and-local-chat) (3)
   - [On-device apps](#on-device-apps) (3)
   - [Research tools](#research-tools) (7)
-- [Runtimes and local serving](#runtimes-and-local-serving) (33)
+- [Runtimes and local serving](#runtimes-and-local-serving) (34)
   - [Inference engines](#inference-engines) (15)
-  - [Local apps and front ends](#local-apps-and-front-ends) (12)
+  - [Local apps and front ends](#local-apps-and-front-ends) (13)
   - [Edge and in-browser](#edge-and-in-browser) (6)
 - [Training, finetune and alignment](#training-finetune-and-alignment) (39)
   - [Pretraining stacks](#pretraining-stacks) (14)
@@ -300,6 +300,7 @@ Engines and apps that load those weights on your own machine. A polished desktop
 - [Ollama](https://github.com/ollama/ollama) — Open-source local runner that pulls a model and serves it. The model license is still the license of the weights you pull.
 - [Open WebUI](https://github.com/open-webui/open-webui) — Open web interface commonly sat in front of Ollama. A UI, not a model.
 - [textgen](https://github.com/oobabooga/textgen) — Open-source desktop app for local LLMs. The old text-generation-webui URL redirects here.
+- [UniqueChat](https://github.com/uniqueopensource/uniquechat) — MIT-licensed browser interface for running compatible Hugging Face chat models and attaching files locally. The first model download needs internet.
 
 ### Edge and in-browser
 

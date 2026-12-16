@@ -3026,5 +3026,15 @@
     "sources": [
       "seed-manual"
     ]
+  },
+  {
+    "url": "https://github.com/uniqueopensource/uniquechat",
+    "title": "UniqueChat",
+    "category": "Runtimes and local serving",
+    "subsection": "Local apps and front ends",
+    "blurb": "MIT-licensed browser interface for running compatible Hugging Face chat models and attaching files locally. The first model download needs internet.",
+    "sources": [
+      "seed-manual"
+    ]
   }
 ]
